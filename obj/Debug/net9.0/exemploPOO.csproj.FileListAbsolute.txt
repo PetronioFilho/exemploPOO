@@ -1,0 +1,14 @@
+C:\cursos\dio\exemploPOO\bin\Debug\net9.0\exemploPOO.exe
+C:\cursos\dio\exemploPOO\bin\Debug\net9.0\exemploPOO.deps.json
+C:\cursos\dio\exemploPOO\bin\Debug\net9.0\exemploPOO.runtimeconfig.json
+C:\cursos\dio\exemploPOO\bin\Debug\net9.0\exemploPOO.dll
+C:\cursos\dio\exemploPOO\bin\Debug\net9.0\exemploPOO.pdb
+C:\cursos\dio\exemploPOO\obj\Debug\net9.0\exemploPOO.GeneratedMSBuildEditorConfig.editorconfig
+C:\cursos\dio\exemploPOO\obj\Debug\net9.0\exemploPOO.AssemblyInfoInputs.cache
+C:\cursos\dio\exemploPOO\obj\Debug\net9.0\exemploPOO.AssemblyInfo.cs
+C:\cursos\dio\exemploPOO\obj\Debug\net9.0\exemploPOO.csproj.CoreCompileInputs.cache
+C:\cursos\dio\exemploPOO\obj\Debug\net9.0\exemploPOO.dll
+C:\cursos\dio\exemploPOO\obj\Debug\net9.0\refint\exemploPOO.dll
+C:\cursos\dio\exemploPOO\obj\Debug\net9.0\exemploPOO.pdb
+C:\cursos\dio\exemploPOO\obj\Debug\net9.0\exemploPOO.genruntimeconfig.cache
+C:\cursos\dio\exemploPOO\obj\Debug\net9.0\ref\exemploPOO.dll
