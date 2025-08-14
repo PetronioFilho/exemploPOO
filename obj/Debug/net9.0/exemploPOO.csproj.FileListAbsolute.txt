@@ -12,3 +12,4 @@ C:\cursos\dio\exemploPOO\obj\Debug\net9.0\refint\exemploPOO.dll
 C:\cursos\dio\exemploPOO\obj\Debug\net9.0\exemploPOO.pdb
 C:\cursos\dio\exemploPOO\obj\Debug\net9.0\exemploPOO.genruntimeconfig.cache
 C:\cursos\dio\exemploPOO\obj\Debug\net9.0\ref\exemploPOO.dll
+C:\cursos\dio\exemploPOO\obj\Debug\net9.0\exemploPOO.sourcelink.json
