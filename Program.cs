@@ -1,18 +1,33 @@
 ﻿using System.Net.NetworkInformation;
 using exemploPOO.Models;
 
-Aluno a1 = new Aluno();
-a1.Nome = "João";
-a1.Idade = 20;
-a1.Nota = 9.5;
-a1.Apresentar();
+
+Pessoa p = new Pessoa("Pessoa");
+Aluno a = new Aluno("Aluno");
+Professor pr = new Professor("Professor");
+
+p.Apresentar();
+a.Apresentar();
+pr.Apresentar();
 
 
-Professor p1 = new Professor();
-p1.Nome = "Maria";
-p1.Idade = 40;
-p1.Salario = 5000.00m;
-p1.Apresentar();
+// Corrente c = new Corrente();
+// c.Creditar(500);
+// c.ExibirSaldo();
+
+
+// Aluno a1 = new Aluno();
+// a1.Nome = "João";
+// a1.Idade = 20;
+// a1.Nota = 9.5;
+// a1.Apresentar();
+
+
+// Professor p1 = new Professor();
+// p1.Nome = "Maria";
+// p1.Idade = 40;
+// p1.Salario = 5000.00m;
+// p1.Apresentar();
 
 
 // ContaCorrente c1 = new ContaCorrente(12345, 1000.00m);
