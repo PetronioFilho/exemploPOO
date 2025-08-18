@@ -1,14 +1,18 @@
 ﻿using System.Net.NetworkInformation;
 using exemploPOO.Models;
 
+Computador c = new Computador();
 
-Pessoa p = new Pessoa("Pessoa");
-Aluno a = new Aluno("Aluno");
-Professor pr = new Professor("Professor");
 
-p.Apresentar();
-a.Apresentar();
-pr.Apresentar();
+
+
+// Pessoa p = new Pessoa("Pessoa");
+// Aluno a = new Aluno("Aluno");
+// Professor pr = new Professor("Professor");
+
+// p.Apresentar();
+// a.Apresentar();
+// pr.Apresentar();
 
 
 // Corrente c = new Corrente();
